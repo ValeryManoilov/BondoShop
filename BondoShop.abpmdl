@@ -1,0 +1,97 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.2.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.2.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.2.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.2.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.2.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.2.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.2.2",
+      "isInstalled": true
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "BondoShop.Application": {
+      "path": "src/BondoShop.Application/BondoShop.Application.abppkg",
+      "folder": "src"
+    },
+    "BondoShop.Application.Tests": {
+      "path": "test/BondoShop.Application.Tests/BondoShop.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "BondoShop.Domain.Shared": {
+      "path": "src/BondoShop.Domain.Shared/BondoShop.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "BondoShop.Application.Contracts": {
+      "path": "src/BondoShop.Application.Contracts/BondoShop.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "BondoShop.HttpApi": {
+      "path": "src/BondoShop.HttpApi/BondoShop.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "BondoShop.HttpApi.Client": {
+      "path": "src/BondoShop.HttpApi.Client/BondoShop.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "BondoShop.EntityFrameworkCore.Tests": {
+      "path": "test/BondoShop.EntityFrameworkCore.Tests/BondoShop.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "BondoShop.EntityFrameworkCore": {
+      "path": "src/BondoShop.EntityFrameworkCore/BondoShop.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "BondoShop.TestBase": {
+      "path": "test/BondoShop.TestBase/BondoShop.TestBase.abppkg",
+      "folder": "test"
+    },
+    "BondoShop.Domain.Tests": {
+      "path": "test/BondoShop.Domain.Tests/BondoShop.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "BondoShop.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/BondoShop.HttpApi.Client.ConsoleTestApp/BondoShop.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "BondoShop.DbMigrator": {
+      "path": "src/BondoShop.DbMigrator/BondoShop.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "BondoShop.HttpApi.Host": {
+      "path": "src/BondoShop.HttpApi.Host/BondoShop.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "BondoShop.Domain": {
+      "path": "src/BondoShop.Domain/BondoShop.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}
